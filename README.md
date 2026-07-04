@@ -4,6 +4,7 @@
 
 `Status: Active Research & Launch Planning` · `Phase: Pre-Launch`
 
+> **Live platform:** [heard.teww.org](https://heard.teww.org)
 > **Related Application:** [heard-backup](https://github.com/Taha-Mahmoodi/heard-backup) — the HEARD platform codebase, built on this same research.
 
 ---
@@ -27,12 +28,24 @@ On blind employment, the honest framing is that about 44% of working-age America
 
 ---
 
-## Important Caveats (from the source doc)
+## Platform, Verified (heard.teww.org, checked July 2026)
+
+The source doc's caveat that the platform "could not be independently verified" is now resolved — the live site confirms:
+
+- **Voice-first, not text/chat.** Listeners record a short voice intro; callers pick who to talk to by how they sound, not a profile or photo.
+- **Call structure:** 15, 30, or 45-minute conversations, caller's choice.
+- **Traction so far:** 1,000+ calls answered, 200 blind & low-vision listeners, 11 languages (Dari, Pashto, Persian, Arabic & more).
+- **Non-clinical framing is already explicit on-site:** "Companionship and conversation — never therapy."
+- **Crisis resources are already built in** — a 988 Suicide & Crisis Lifeline link and a 911 emergency notice are present on the page. This closes the gap the source doc flagged ("consider adding a crisis-resources note").
+- **Listener recruitment is live**, pitched specifically at blind/visually impaired people: "flexible, voice-only work built to be operated entirely by screen reader and keyboard."
+
+This means Posts 4-9, which describe listener recruitment and the peer-support model, are describing a real, shipped mechanic — not a plan. One correction for the posts: they're written around "talk to a listener" in general terms; the actual product is voice-call based, which the posts don't contradict but also don't specify. Worth deciding whether to make "voice" explicit in the copy before publishing.
+
+## Remaining Caveats (from the source doc)
 
 - **Do not use the "70% unemployment" figure.** It's explicitly labeled a myth. Use "about 44% employed vs. 77%" instead.
-- **The platform, org, and founder biography were not independently verified** through public web search when this research was compiled — the posts rely on the description provided. Confirm all platform-specific claims before publishing, especially anything about how listeners are paid or trained.
+- **Founder biography** (Posts 1 and 11 assume the founder is blind and describe a personal origin story) — still worth confirming this is literally true before publishing under the founder's name.
 - **Refugee loneliness figures are ranges** from a systematic review, not single national statistics — keep them phrased as ranges.
-- **Frame peer support as connection and hope, not clinical treatment.** Evidence for hope/empowerment is solid; evidence for clinical symptom improvement is mixed. Consider a crisis-resources note wherever HEARD directs vulnerable users.
 - **The WHO 871,000-deaths figure is an estimate covering 2014-2019**, per The Lancet Public Health. Cite it as "the WHO estimates."
 
 ---

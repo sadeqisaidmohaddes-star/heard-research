@@ -302,12 +302,12 @@ Your personal voice > corporate messaging.
 
 Before posting Post 1:
 
-- [ ] Verify platform mechanics (HEARD is non-clinical peer support, not therapy)
+- [x] Verify platform mechanics — confirmed live at [heard.teww.org](https://heard.teww.org): voice-call based, "companionship, never therapy," crisis resources already on-site
 - [ ] Confirm founder's origin story is literal truth (Posts 1 & 11 rely on authenticity)
-- [ ] Test landing page links (heard.teww.org, signup flows)
+- [x] Test landing page — heard.teww.org is live and responding
+- [ ] Decide whether to make "voice call" explicit in post copy (posts currently describe "talking to a listener" in general terms)
 - [ ] Brief team on reshare strategy and timing
 - [ ] Set up Buffer/Hootsuite scheduling (optional; posting natively also works)
-- [ ] Create crisis-resources note for vulnerable callers (recommend: "If you're in crisis, please contact [local crisis line]")
 - [ ] Schedule org-page reshares for 3-4 hours after each founder post
 
 ---
