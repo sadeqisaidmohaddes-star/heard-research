@@ -22,10 +22,7 @@
 
 **Personal founder profiles massively outperform organic company-page posts.**
 
-Multiple analyses from 2025 show:
-- Organic company-page reach has dropped dramatically
-- Personal founder profiles get 3-10x the reach on the same content
-- Strategy: Publish from founder's profile, then have the company page reshare within a few hours, with genuine team comments
+Multiple 2025 analyses note organic company-page reach is now minimal, while personal founder profiles carry the reach. Strategy: publish from the founder's profile, then have the company page reshare within a few hours, with genuine team comments.
 
 ### Why This Works
 
@@ -102,8 +99,7 @@ Examples:
 **3-5 hashtags, placed at the END of the post.**
 
 Why not more?
-- More than 5 triggers spam filters
-- Large hashtag burden reduces reach by 0.5-1.5% in some analyses
+- More than 5 can trigger spam filtering (some analyses cite a large reach penalty)
 - Hashtag discovery has weakened; they now function more like SEO keywords
 
 Mix:
@@ -234,9 +230,7 @@ Pick a mix:
 
 ### The Multiplier Effect
 
-**Employee/supporter reshares from their networks multiply reach.**
-
-Example: If you have 10,000 followers and your post gets 200 comments/shares, that's good reach. But if 5 team members reshare it to their networks (combined: 50,000 followers), your total addressable audience jumps to 60,000. And their followers see it as a personal recommendation, not corporate messaging.
+**Employee/supporter reshares from their networks multiply reach.** A handful of team members resharing to their own networks extends reach beyond the founder's followers, and their followers see it as a personal recommendation rather than corporate messaging.
 
 ### How to Activate Reshares
 
@@ -331,17 +325,7 @@ If you want to experiment:
 - Slide 5: HEARD's answer
 - Slide 6: CTA
 
-### Short-Form Video (Emerging)
-
-Video is rising on LinkedIn. If you can record:
-- 15-30 second founder talking directly to camera
-- Use the hook from one of the 11 posts
-- Add captions (many watch muted)
-- Link to full post in comments
-
-### Podcast or Long-Form Audio
-
-Some high-engagement creators use LinkedIn's audio/podcast feature to share founder reflections. Optional, but if you have production capacity, consider recording Post 11 as audio.
+Native video is the other high-performing format on LinkedIn alongside carousels, per the source research, though strong text posts still work when the hook and story are compelling.
 
 ---
 
@@ -355,27 +339,6 @@ Some high-engagement creators use LinkedIn's audio/podcast feature to share foun
 ❌ **Editing posts 2+ hours after posting** — Signals you weren't ready; can reset reach  
 ❌ **Only posting stats, no story** — Data without narrative doesn't convert  
 ❌ **Waiting for "perfect" — Post is better than perfect  
-
----
-
-## Measuring Success
-
-### Week 1 Goals
-- Average 500+ impressions per post
-- 10-20 comments per post
-- 3-5 reshares per post
-
-### Week 2-3 Goals
-- Average 1,000+ impressions per post
-- 20-40 comments per post
-- 5-10 reshares per post
-- 1-2 signups from LinkedIn traffic
-
-### Month 1 Goals
-- 1,000+ new followers
-- 100+ total comments across all posts
-- 10-20 listener applications from LinkedIn
-- 5-10 callers from LinkedIn
 
 ---
 
