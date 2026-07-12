@@ -64,3 +64,8 @@ If you find additional sources, spot an outdated statistic, or have field feedba
 ---
 
 **Last Updated:** July 2026
+
+## Contributors
+
+- Taha Mahmoodi
+- Said Towfiq Mowafaq
