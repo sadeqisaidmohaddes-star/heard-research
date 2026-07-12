@@ -57,7 +57,6 @@ The hook must:
 - ✅ Stand alone (make sense without the rest)
 - ✅ Create curiosity or emotional resonance
 - ✅ Lead people to click "See more"
-- ❌ NOT be a question (those underperform in 2025 algorithm)
 - ❌ NOT be a plea to engage ("comment below," "what do you think?")
 
 ### Body Structure
@@ -338,7 +337,7 @@ Native video is the other high-performing format on LinkedIn alongside carousels
 ❌ **Engagement bait** — Penalized by algorithm  
 ❌ **Editing posts 2+ hours after posting** — Signals you weren't ready; can reset reach  
 ❌ **Only posting stats, no story** — Data without narrative doesn't convert  
-❌ **Waiting for "perfect" — Post is better than perfect  
+❌ **Waiting for "perfect"** — Post is better than perfect  
 
 ---
 
